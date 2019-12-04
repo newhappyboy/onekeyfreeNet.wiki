@@ -1,6 +1,4 @@
-<img class="wp-image-128 aligncenter" src="http://localhost/wp-content/uploads/2019/12/hostwinds11.jpg" alt="" width="513" height="258" />
-
-Hostwinds算不上是最好的云服务器主机供应商-比如说对新手的文档支持方面，但从整体而言，该厂商提供的产品服务在性能、可靠性和技术支持方面是比较适合国人<strong>折腾使用</strong>的。
+Hostwinds算不上是最强的云服务器主机供应商-比如说对新手的文档支持方面，但从整体而言，该厂商提供的产品服务在性能、可靠性和技术支持方面是比较适合国人<strong>折腾使用</strong>的。
 <h2>厂商简介</h2>
 Hostwinds为你提供了云计算产品线的全面方案，包括托管型和非托管型的Linux服务器或Windows服务器，套餐提供了入门廉价选择与高级进阶选择。起步价格从每月$ 3.29的托管计划开始，可为您提供从1个vCPU和1GB内存的入门产品到功能强大的16个vCPU 和96GB内存以及 9TB带宽的高端产品。支持选择多个Linux常见发行版本，也可以选择Windows托管服务，有托管和非托管选项。
 
@@ -31,4 +29,5 @@ Hostwind所提供的套餐价格和你最选择的服务时间（月付/季付/�
 <ul>
  	<li>初学者的完整指南</li>
 </ul>
+
 限时活动，通过 [**本优惠链接**](https://www.hostwinds.com/7302.html) 进入Hostwinds 首页可以获得 6 折优惠，支持支付宝付款，欢迎购买注册。
