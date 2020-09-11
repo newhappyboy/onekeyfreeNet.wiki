@@ -36,7 +36,7 @@
 <td align="center">500 GB /月</td>
 <td align="center">TCP &amp; UDP</td>
 <td align="center">$5.88 / 月</td>
-<td align="center"><a href="http://www.xiaojichang.xyz/go/justmysocks5-88/" target="_blank" rel="nofollow noopener noreferrer"><span style="color: #ff0000;">购买</span></a></td>
+<td align="center"><a href="https://justmysocks3.net/members/aff.php?aff=5271" target="_blank" rel="nofollow noopener noreferrer"><span style="color: #ff0000;">购买</span></a></td>
 </tr>
 <tr>
 <td align="center">Just My Socks 1000</td>
@@ -45,7 +45,7 @@
 <td align="center">1TB /月</td>
 <td align="center">TCP &amp; UDP</td>
 <td align="center"><strong>$9.88 / 月</strong></td>
-<td align="center"><a href="http://www.xiaojichang.xyz/go/justmysocks9-88/" target="_blank" rel="nofollow noopener noreferrer"><span style="color: #ff0000;">购买</span></a></td>
+<td align="center"><a href="https://justmysocks3.net/members/aff.php?aff=5271" target="_blank" rel="nofollow noopener noreferrer"><span style="color: #ff0000;">购买</span></a></td>
 </tr>
 <tr>
 <td align="center">Just My Socks 5000</td>
